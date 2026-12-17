@@ -1,0 +1,18 @@
+{
+  "name": "mini-core-comisiones",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Mini-core MVC: calcula la comisión de los vendedores en un rango de fechas",
+  "engines": { "node": ">=20.19" },
+  "workspaces": ["server", "client"],
+  "scripts": {
+    "configurar": "npm run configurar -w server",
+    "db:crear": "npm run db:crear -w server",
+    "dev:server": "npm run dev -w server",
+    "dev:client": "npm run dev -w client",
+    "build": "npm run build -w client",
+    "start": "npm start -w server",
+    "test": "npm test -w server"
+  }
+}

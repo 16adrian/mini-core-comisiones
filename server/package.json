@@ -1,0 +1,19 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "configurar": "node db/configurar.js",
+    "db:crear": "node db/crear-base.js",
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.2.2",
+    "dotenv": "^17.0.0",
+    "express": "^5.1.0",
+    "ws": "^8.23.3"
+  }
+}

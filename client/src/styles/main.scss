@@ -1,0 +1,116 @@
+$tinta: #1c2b33;
+$suave: #5a6b75;
+$linea: #d5dde1;
+$fondo: #f3f6f7;
+$acento: #0b6b63;
+$peligro: #b3261e;
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: $fondo;
+  color: $tinta;
+  font: 16px/1.5 system-ui, 'Segoe UI', sans-serif;
+}
+
+h1 { margin: 0 0 1rem; font-size: 1.6rem; }
+
+:focus-visible { outline: 3px solid rgba($acento, .45); outline-offset: 2px; }
+
+.cabecera {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .5rem 2rem;
+  padding: .75rem 1.5rem;
+  background: $tinta;
+  color: #fff;
+
+  &__menu { display: flex; flex-wrap: wrap; gap: .25rem; }
+
+  &__enlace {
+    padding: .4rem .8rem;
+    border-radius: 4px;
+    color: #d3dde2;
+    text-decoration: none;
+    &:hover { color: #fff; }
+    &.active { background: $acento; color: #fff; }
+  }
+}
+
+.contenido { max-width: 960px; margin: 0 auto; padding: 2rem 1.5rem; }
+
+.formulario {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.campo {
+  flex: 1 1 180px;
+  &__etiqueta { display: block; margin-bottom: .25rem; font-size: .9rem; color: $suave; }
+  &__control {
+    width: 100%;
+    height: 42px;
+    padding: 0 .6rem;
+    border: 1px solid #93a3ac;
+    border-radius: 4px;
+    background: #fff;
+    color: inherit;
+    font: inherit;
+  }
+}
+
+.boton {
+  height: 42px;
+  padding: 0 1.2rem;
+  border: 0;
+  border-radius: 4px;
+  background: $acento;
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  &:hover { background: #08524c; }
+}
+
+.enlace {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: $acento;
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+  &--peligro { color: $peligro; }
+}
+
+.aviso {
+  margin: 0 0 1.25rem;
+  padding: .7rem 1rem;
+  border-radius: 4px;
+  &--ok { background: #dcefe9; color: #07483f; }
+  &--error { background: #fbe4e2; color: #8a1c15; }
+}
+
+.vacio { padding: 2rem; border: 1px dashed #93a3ac; text-align: center; color: $suave; }
+
+.tabla-marco { overflow-x: auto; border: 1px solid $linea; border-radius: 4px; background: #fff; }
+
+.tabla {
+  width: 100%;
+  border-collapse: collapse;
+
+  th, td { padding: .65rem 1rem; text-align: left; white-space: nowrap; }
+  th { font-size: .9rem; color: $suave; }
+  tbody tr { border-top: 1px solid $linea; }
+  tfoot { border-top: 2px solid $tinta; font-weight: 700; }
+
+  & &__numero { text-align: right; font-variant-numeric: tabular-nums; }
+  & &__accion { text-align: right; }
+  &__detalle { background: $fondo; color: $suave; font-size: .93rem; }
+  &__detalle td:first-child { padding-left: 2rem; }
+}
