@@ -4,7 +4,7 @@ Aplicación web MVC que **filtra las ventas por un rango de fechas y calcula la 
 
 | | |
 |---|---|
-| **Aplicación en línea** | PEGAR_LINK_RENDER |
+| **Aplicación en línea**: https://mini-core-comisiones-rjcu.onrender.com/ |
 | **Video explicativo** | PEGAR_LINK_YOUTUBE |
 | **Materia** | Ingeniería Web (ISWZ3101), UDLA, período 202710 |
 
